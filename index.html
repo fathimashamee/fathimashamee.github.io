@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fathima Shameeha — Software Engineer · AI/ML Developer</title>
+<meta name="description" content="Portfolio of M.S.M. Fathima Shameeha — Software Engineer, AI/ML developer, and published researcher based in Sri Lanka.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Outfit:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<canvas id="sky" aria-hidden="true"></canvas>
+<div class="sky-glow" aria-hidden="true"></div>
+<canvas id="nebula-cv" aria-hidden="true"></canvas>
+
+<nav>
+  <div class="nav-in">
+    <a class="brand" href="#/home" aria-label="Home">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path d="M12 2l1.8 6.2L20 10l-6.2 1.8L12 18l-1.8-6.2L4 10l6.2-1.8L12 2z" fill="#F3C878"/>
+        <circle cx="19" cy="19" r="2" fill="#7ED4C6"/>
+      </svg>
+      <span>Fathima Shameeha</span>
+    </a>
+    <button id="menu-btn" aria-label="Toggle menu">Menu</button>
+    <div class="nav-links" id="nav-links">
+      <a href="#/home" data-page="home">Home</a>
+      <a href="#/about" data-page="about">About</a>
+      <a href="#/skills" data-page="skills">Skills</a>
+      <a href="#/projects" data-page="projects">Projects</a>
+      <a href="#/research" data-page="research">Research</a>
+      <a href="#/contact" data-page="contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<main class="shell">
+
+  <!-- ============ HOME ============ -->
+  <section class="page" id="home">
+    <div class="hero">
+      <div>
+        <div class="eyebrow">Rajagiriya · Sri Lanka</div>
+        <h1>Software engineer,<br><em>with eyes on the sky.</em></h1>
+        <p class="type-line"><span id="typer"></span><span class="cursor">|</span></p>
+        <p class="lede">I'm Shameeha — a Software Engineering (Hons) graduate who builds web systems, AI-powered applications, and multilingual digital tools. My work spans production university platforms, medical AI, and research-driven software. I've led teams in both academic and professional settings, and I'm currently open to software engineering, AI/ML, research, and freelance opportunities. The stars on this site are not a gimmick — I've simply always found the night sky beautiful.</p>
+        <div class="hero-actions">
+          <a class="btn gold" href="#/projects">View projects →</a>
+          <a class="btn ghost" href="#/research">Research</a>
+          <a class="btn ghost" href="#/contact">Get in touch</a>
+          <a class="btn ghost" href="Fathima_Shameeha_CV.pdf" download>Download CV ↓</a>
+        </div>
+        <div class="scroll-hint"><i></i> A star may fall while you read</div>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><b>4</b><span>Production modules delivered for the MyOUSL student portal</span></div>
+        <div class="stat"><b>5</b><span>Member final-year team led for NeuroSight, an AI-enabled brain tumour platform</span></div>
+        <div class="stat"><b>210</b><span>Trilingual patient-education sections built across English, Sinhala, and Tamil</span></div>
+        <div class="stat"><b>1</b><span>Peer-reviewed publication presented at ICPIES 2025</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="page" id="about">
+    <div class="eyebrow">About</div>
+    <h2>From bio-science to <em>building intelligent systems.</em></h2>
+    <div class="split">
+      <div class="prose">
+        <p>My path into software was not a straight line — it was an orbit. I began in <strong>biological sciences</strong>, then pursued a <strong>Software Engineering (Hons) degree</strong> at the Open University of Sri Lanka while working in parallel as a data-entry operator for two years. That route shaped how I work: carefully, persistently, and with a strong respect for systems that need to be reliable for real people.</p>
+        <p>During my degree, I moved from learning software engineering to leading it in practice. I directed a <strong>4-member intern team</strong> at the OUSL IT Division contributing production modules to the MyOUSL student portal, and I also led a <strong>5-member final-year team</strong> building NeuroSight — an AI-powered brain tumour detection and patient-management platform that grew into published research.</p>
+        <p>I'm especially drawn to work that sits at the intersection of <strong>software engineering, AI/ML, and real-world usability</strong>: enterprise web platforms, multilingual digital tools, research-driven systems, healthcare technology, and applications that need to serve people clearly and reliably. I work in English, Sinhala, and Tamil, and some of the product decisions I'm proudest of are the ones that made a system more understandable across all three.</p>
+        <p>Outside of code, I write fiction and admire the night sky — as a happy amateur, not an astronomer. Longer term, I'm interested in how software and AI can support areas like <strong>medical decision support, environmental monitoring, and other high-impact problem spaces</strong>. For now, my focus is simple: build excellent systems, keep learning, and work with people who care about doing meaningful things well.</p>
+        <div class="mini-h">Leadership &amp; community</div>
+        <div class="chips">
+          <span class="chip">Treasurer · Curious'18</span>
+          <span class="chip">Treasurer · FBMV Welfare Society</span>
+          <span class="chip">IT Union member</span>
+          <span class="chip">SLASSCOM FCB Bootcamp '23</span>
+        </div>
+      </div>
+      <div class="const-card">
+        <h3>The journey, as a constellation</h3>
+        <div class="sub">Six stars · one path</div>
+        <svg id="constellation" viewBox="0 0 420 360" role="img" aria-label="Timeline of career milestones drawn as a constellation">
+          <polyline class="cline" points="50,300 130,240 105,160 210,120 300,170 360,60"/>
+          <circle class="cstar" style="animation-delay:1.4s" cx="50"  cy="300" r="5"/>
+          <circle class="cstar" style="animation-delay:1.7s" cx="130" cy="240" r="5"/>
+          <circle class="cstar" style="animation-delay:2.0s" cx="105" cy="160" r="5"/>
+          <circle class="cstar" style="animation-delay:2.3s" cx="210" cy="120" r="5"/>
+          <circle class="cstar" style="animation-delay:2.6s" cx="300" cy="170" r="5"/>
+          <circle class="cstar" style="animation-delay:2.9s" cx="360" cy="60"  r="6.5"/>
+          <text x="50"  y="322" style="animation-delay:1.5s" text-anchor="middle">2018 · A/L Bio Science</text>
+          <text x="138" y="262" style="animation-delay:1.8s" text-anchor="start">2022 · Data Entry, Webdelico</text>
+          <text x="95"  y="145" style="animation-delay:2.1s" text-anchor="middle">2021 · B.SE (Hons), OUSL</text>
+          <text x="210" y="103" style="animation-delay:2.4s" text-anchor="middle">2025 · NeuroSight lead</text>
+          <text x="305" y="192" style="animation-delay:2.7s" text-anchor="start">2025 · Intern team leader</text>
+          <text x="356" y="42"  style="animation-delay:3.0s" text-anchor="middle">2025 · Published, ICPIES</text>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SKILLS ============ -->
+  <section class="page" id="skills">
+    <div class="eyebrow">Skills</div>
+    <h2>A sky map of <em>what I work with.</em></h2>
+    <p class="lede">Every cluster below is battle-tested — these are the tools behind shipped systems, not a wishlist.</p>
+    <div class="sky-grid">
+      <div class="cluster">
+        <h3><span class="dot"></span>Web &amp; Frameworks</h3>
+        <div class="tagset">
+          <span class="tag">ASP.NET Core MVC (.NET 10)</span><span class="tag">React (PWA)</span>
+          <span class="tag">FastAPI</span><span class="tag">REST APIs</span><span class="tag">Bootstrap 5</span>
+          <span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">i18next</span>
+        </div>
+      </div>
+      <div class="cluster teal">
+        <h3><span class="dot"></span>AI / Machine Learning</h3>
+        <div class="tagset">
+          <span class="tag">DistilBERT fine-tuning</span><span class="tag">FAISS</span>
+          <span class="tag">scikit-learn</span><span class="tag">TF-IDF · SVC</span>
+          <span class="tag">EfficientNetV2</span><span class="tag">DenseNet201</span>
+          <span class="tag">Grad-CAM (XAI)</span>
+        </div>
+      </div>
+      <div class="cluster">
+        <h3><span class="dot"></span>Languages</h3>
+        <div class="tagset">
+          <span class="tag">Python</span><span class="tag">C#</span><span class="tag">Java</span>
+          <span class="tag">JavaScript</span><span class="tag">PHP</span><span class="tag">SQL</span>
+        </div>
+      </div>
+      <div class="cluster teal">
+        <h3><span class="dot"></span>Databases &amp; ORM</h3>
+        <div class="tagset">
+          <span class="tag">SQL Server</span><span class="tag">PostgreSQL</span><span class="tag">MySQL</span>
+          <span class="tag">MongoDB</span><span class="tag">EF Core</span>
+        </div>
+      </div>
+      <div class="cluster">
+        <h3><span class="dot"></span>Blockchain &amp; Storage</h3>
+        <div class="tagset">
+          <span class="tag">Ethereum (Sepolia)</span><span class="tag">IPFS · Pinata</span><span class="tag">AES encryption</span>
+        </div>
+      </div>
+      <div class="cluster teal">
+        <h3><span class="dot"></span>Tools &amp; Practices</h3>
+        <div class="tagset">
+          <span class="tag">Git</span><span class="tag">GitHub Actions CI/CD</span><span class="tag">Docker</span>
+          <span class="tag">Clean Architecture</span><span class="tag">Agile · Scrum</span>
+          <span class="tag">Figma</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROJECTS ============ -->
+  <section class="page" id="projects">
+    <div class="eyebrow">Projects</div>
+    <h2>Systems that <em>shipped.</em></h2>
+
+    <div class="feature">
+      <span class="flag">★ Flagship · Final Year Project</span>
+      <h3>NeuroSight — AI Brain Tumour Detection &amp; Patient Management</h3>
+      <p class="lede" style="max-width:100%">Team leader of a 5-member team building an end-to-end clinical platform. I personally built the multilingual AI chatbot pipeline, the trilingual patient PWA, and the blockchain record integration, while coordinating the deep-learning MRI classification work across the team.</p>
+      <div class="metrics">
+        <div class="metric"><b>98.69%</b><span>team's model accuracy</span></div>
+        <div class="metric"><b>3</b><span>languages, one PWA</span></div>
+        <div class="metric"><b>210</b><span>education sections</span></div>
+        <div class="metric"><b>5</b><span>member team led</span></div>
+      </div>
+      <details class="more">
+        <summary>What's under the hood</summary>
+        <ul>
+          <li><strong>WaveFusionNet</strong> — the team's EfficientNetV2 + DenseNet201 ensemble with dual-path Grad-CAM, so clinicians see <em>why</em> the model classified a tumour. My teammates led the model; I led the team and integration.</li>
+          <li><strong>Multilingual AI chatbot</strong> — fine-tuned DistilBERT with FAISS vector search, TF-IDF/SVC fallback, and emergency keyword detection, served as RESTful APIs via a FastAPI microservice.</li>
+          <li><strong>Tamper-proof records</strong> — doctor-confirmed results anchored on Ethereum (Sepolia) and IPFS via Pinata, with AES client-side encryption.</li>
+          <li><strong>Patient PWA</strong> — React + i18next, 70 education sections per language across English, Sinhala, and Tamil.</li>
+          <li><strong>Patient record management</strong> — a clinical web application handling patient records, doctor confirmations, and result workflows end-to-end.</li>
+        </ul>
+      </details>
+      <div class="tagset" style="margin-top:16px">
+        <span class="tag">React PWA</span><span class="tag">FastAPI</span><span class="tag">DistilBERT</span>
+        <span class="tag">FAISS</span><span class="tag">Ethereum (Sepolia)</span><span class="tag">IPFS</span><span class="tag">PostgreSQL</span>
+      </div>
+    </div>
+
+    <div class="proj-grid">
+      <div class="proj">
+        <h3>MyOUSL Student Portal</h3>
+        <p>Directed a 4-member Agile intern team shipping an enterprise-grade, production ASP.NET Core MVC (.NET 10) portal for thousands of OUSL students — delivering Exam Registration, My Program, Course Progress, and Results modules end-to-end with Clean Architecture, EF Core, and GitHub Actions CI/CD.</p>
+        <div class="tagset">
+          <span class="tag">ASP.NET Core</span><span class="tag">EF Core</span><span class="tag">SQL Server</span><span class="tag">Clean Architecture</span><span class="tag">GitHub Actions CI/CD</span><span class="tag">iText7</span>
+        </div>
+      </div>
+      <div class="proj">
+        <h3>Intelligent Study Planner</h3>
+        <p>AI-assisted study scheduler — predicts daily study hours with a rule-based engine plus optional Linear Regression, detects deadline clashes with automatic adjustment, and generates multi-day timetables with breaks and subject rotation.</p>
+        <div class="tagset">
+          <span class="tag">Python</span><span class="tag">scikit-learn</span><span class="tag">Linear Regression</span><span class="tag">CLI</span>
+        </div>
+      </div>
+      <div class="proj">
+        <h3>Globetrotter</h3>
+        <p>A self-help tourism Android application built in Java, designed to support travel planning and on-the-go exploration. It includes persisted trip data, map-based location support, compass-assisted navigation, and an offline-friendly mobile experience for travellers.</p>
+        <div class="tagset">
+          <span class="tag">Java</span><span class="tag">Google Maps API</span><span class="tag">Firebase</span><span class="tag">SQLite</span>
+        </div>
+      </div>
+      <div class="proj">
+        <h3>SMARTLIB</h3>
+        <p>A group-built library management system and my first experience leading a software team. I coordinated the group and contributed to interface design for search and reporting workflows. Technically, it was an early project; in hindsight, its biggest value was teaching me how to guide a team, divide work, and keep a shared build moving — lessons that later shaped how I led NeuroSight and the MyOUSL internship team.</p>
+        <div class="tagset">
+          <span class="tag">Team lead</span><span class="tag">Group project</span><span class="tag">UI design</span>
+        </div>
+      </div>
+      <div class="proj">
+        <h3>Pearl of the Indian Ocean</h3>
+        <p>A responsive tourism showcase website built as a front-end web project, focused on presenting Sri Lankan destinations through clean layout, visual storytelling, and lightweight interaction — built with HTML, CSS, JavaScript, and Bootstrap.</p>
+        <div class="tagset">
+          <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Bootstrap</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ RESEARCH ============ -->
+  <section class="page" id="research">
+    <div class="eyebrow">Research</div>
+    <h2>Where the ocean meets <em>the algorithm.</em></h2>
+    <div class="paper">
+      <h3>Detecting Underwater Macroplastic Pollution: A Review on AI-Based Computer Vision Methods and Their Relevance to Sri Lanka's Marine Ecosystem</h3>
+      <div class="venue">SHAMEEHA, M.S.M.F. &amp; SIYAD, N.M. · ICPIES 2025 — 2nd International Conference on Plastics, Innovations, and Environmental Sustainability</div>
+      <p>Sri Lanka ranks among the world's top contributors to marine plastic waste, yet underwater macroplastic monitoring remains nearly unexplored here. This review synthesizes global AI and computer-vision approaches — YOLO, Faster R-CNN, U-Net, Mask R-CNN — against Sri Lanka's realities, and argues for lightweight, low-cost detection systems, a national annotated dataset, and AI-informed marine policy. It closes with a concrete roadmap toward a baseline AI monitoring network by 2027.</p>
+    </div>
+    <div class="paper" style="margin-top:26px">
+      <h3>Research interests</h3>
+      <p>I'm interested in research that combines <strong style="color:var(--text)">AI, software systems, and real-world impact</strong> — particularly in areas such as:</p>
+      <ul class="interests">
+        <li>medical AI and clinical decision-support systems</li>
+        <li>computer vision and explainable AI for sensitive domains</li>
+        <li>multilingual AI systems and accessible digital health tools</li>
+        <li>human-centred NLP for low-resource languages like Sinhala and Tamil</li>
+        <li>AI-assisted education and student-support tools</li>
+        <li>environmental monitoring, sustainability, and data-driven public-interest systems</li>
+      </ul>
+    </div>
+    <div class="orbit-note">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <circle cx="12" cy="12" r="4" fill="#7ED4C6"/>
+        <ellipse cx="12" cy="12" rx="10" ry="4.5" stroke="#7ED4C6" stroke-width="1" transform="rotate(-20 12 12)"/>
+      </svg>
+      <p><strong style="color:var(--text)">An early-stage curiosity:</strong> I'm also interested in longer-horizon questions around <strong>space-weather monitoring and solar-storm prediction</strong>. At the moment, that interest is exploratory rather than established research work — but it reflects the kind of interdisciplinary problem space I'm drawn to: data, uncertainty, systems, and the challenge of building useful tools around them.</p>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="page" id="contact">
+    <div class="eyebrow">Contact</div>
+    <h2>Let's build something <em>worth looking up to.</em></h2>
+    <div class="contact-wrap">
+      <div class="prose">
+        <p>Three kinds of messages make my day: <strong>software engineering, AI/ML, and data roles</strong> in Colombo or remote-friendly teams; <strong>research collaborations</strong> in medical AI, computer vision, or environmental monitoring; and <strong>freelance projects</strong> — if you need a website, web app, or AI-powered tool built, I'd love to hear what you're imagining.</p>
+        <p>I respond fastest by email, and I read everything personally.</p>
+        <div class="mini-h">Languages</div>
+        <div class="lang-row">
+          <span class="chip">English · Professional</span>
+          <span class="chip">Sinhala · Native</span>
+          <span class="chip">Tamil · Native</span>
+        </div>
+      </div>
+      <div class="c-links">
+        <a class="c-link" href="mailto:fshamlink99@gmail.com">
+          <span class="ic">✉</span>
+          <span><small>Email</small><span>fshamlink99@gmail.com</span></span>
+        </a>
+        <a class="c-link" href="https://www.linkedin.com/in/fathima-shameeha" target="_blank" rel="noopener">
+          <span class="ic">in</span>
+          <span><small>LinkedIn</small><span>linkedin.com/in/fathima-shameeha</span></span>
+        </a>
+        <a class="c-link" href="https://github.com/fathimashamee" target="_blank" rel="noopener">
+          <span class="ic">&lt;/&gt;</span>
+          <span><small>GitHub</small><span>github.com/fathimashamee</span></span>
+        </a>
+        <a class="c-link" href="tel:+94771875950">
+          <span class="ic">✆</span>
+          <span><small>Phone</small><span>+94 77 187 5950</span></span>
+        </a>
+        <a class="c-link" href="Fathima_Shameeha_CV.pdf" download>
+          <span class="ic">↓</span>
+          <span><small>Curriculum Vitae</small><span>Download my CV (PDF)</span></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  Designed and built by <b>Fathima Shameeha</b> · © 2026 · Every star on this page is drawn live in your browser — view source to see how
+</footer>
+
+<!-- ============ ASTRO CHATBOT ============ -->
+<button id="astro-fab" aria-label="Chat with Shameeha's assistant" title="Chat with me!">
+  <svg viewBox="0 0 64 64" fill="none" aria-hidden="true">
+    <ellipse cx="32" cy="54" rx="14" ry="4" fill="rgba(243,200,120,.15)"/>
+    <rect x="20" y="30" width="24" height="20" rx="9" fill="#E9EDFB"/>
+    <rect x="14" y="33" width="7" height="12" rx="3.5" fill="#C9D1EE"/>
+    <rect x="43" y="33" width="7" height="12" rx="3.5" fill="#C9D1EE"/>
+    <circle cx="32" cy="20" r="13" fill="#E9EDFB"/>
+    <path d="M22 20a10 10 0 0 1 20 0c0 4-3.5 8-10 8s-10-4-10-8z" fill="#101736"/>
+    <circle cx="28" cy="19" r="1.8" fill="#F3C878"/>
+    <circle cx="36" cy="19" r="1.8" fill="#F3C878"/>
+    <path d="M29.5 23c1.5 1.2 3.5 1.2 5 0" stroke="#F3C878" stroke-width="1.4" stroke-linecap="round"/>
+    <rect x="27" y="38" width="10" height="6" rx="3" fill="#7ED4C6" opacity=".85"/>
+  </svg>
+</button>
+
+<div id="astro-panel" role="dialog" aria-label="Chat with Shameeha's assistant">
+  <div class="astro-head">
+    <svg viewBox="0 0 64 64" fill="none" aria-hidden="true">
+      <circle cx="32" cy="26" r="15" fill="#E9EDFB"/>
+      <path d="M20 26a12 12 0 0 1 24 0c0 5-4 9-12 9s-12-4-12-9z" fill="#101736"/>
+      <circle cx="27" cy="25" r="2" fill="#F3C878"/><circle cx="37" cy="25" r="2" fill="#F3C878"/>
+      <path d="M28.5 29.5c2 1.4 5 1.4 7 0" stroke="#F3C878" stroke-width="1.5" stroke-linecap="round"/>
+    </svg>
+    <div><b>Astro-Shameeha</b><small>Shameeha's on-site assistant</small></div>
+    <button id="astro-close" aria-label="Close chat">✕</button>
+  </div>
+  <div id="astro-msgs"></div>
+  <div class="astro-chips">
+    <button data-q="Tell me about your projects">Projects</button>
+    <button data-q="What are your skills?">Skills</button>
+    <button data-q="Tell me about your research">Research</button>
+    <button data-q="Do you take freelance projects?">Freelance</button>
+    <button data-q="How can I contact you?">Contact</button>
+    <button data-q="Can I get your CV?">CV</button>
+  </div>
+  <div class="astro-input">
+    <input id="astro-in" type="text" placeholder="Ask me something…" aria-label="Type a message">
+    <button id="astro-send">Send</button>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+<script src="js/chatbot-rules.js"></script>
+<script src="js/chatbot.js"></script>
+</body>
+</html>

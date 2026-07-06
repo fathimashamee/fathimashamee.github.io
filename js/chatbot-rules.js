@@ -79,7 +79,7 @@ const RULES = [
    {k:['salary','compensation','expected pay','pay expectation'],
      r:"Fair question — but salary depends on the role, scope, and team, so Shameeha discusses it directly rather than through a chatbot. Drop her a line with the role details: <a href='mailto:fshamlink99@gmail.com'>fshamlink99@gmail.com</a>"},
    {k:['weakness','weaknesses'],
-     r:"An honest one: Shameeha would say she's still building depth in areas she hasn't shipped with yet — like cloud platforms and formal testing frameworks — and she'd rather tell you that plainly than pad her CV with keywords. What she has shipped with, she can defend line by line."},
+     r:"An honest one: I would say I am still building depth in areas she hasn't shipped with yet — like cloud platforms and formal testing frameworks — and I'd rather tell you that plainly than pad her CV with keywords. What I have shipped with, I can defend line by line."},
    {k:['hobby','hobbies','free time','for fun','fiction','stories','what do you do outside'],
      r:"Outside of code, Shameeha writes fiction — she's working on original fantasy stories — and she loves the night sky, which is why this whole site looks the way it does. 🌌"},
    {k:['religion','faith','muslim','islam'],

@@ -92,8 +92,7 @@ const RULES = [
      r:"Shameeha holds a <b>Bachelor of Software Engineering (Hons)</b> from the Open University of Sri Lanka (2021–2026), preceded by GCE A/Ls in Bio Science. The degree came with a published paper, two team leaderships, and a shipped production system — the transcript is only half the story. 🎓"},
    {k:['speak','sinhala','tamil','english','trilingual','which languages do you speak'],
      r:"Shameeha is trilingual: <b>English</b> (professional), <b>Sinhala</b> (native), and <b>Tamil</b> (native) — and she builds software in all three. The NeuroSight patient app serves 210 education sections across the three languages."},
-   {k:['whatsapp','phone number','call you','your number'],
-     r:"You can reach Shameeha at <a href='tel:+94771875950'>+94 77 187 5950</a> for professional matters — though email gets the fastest, most thoughtful reply: <a href='mailto:fshamlink99@gmail.com'>fshamlink99@gmail.com</a>"}
-];
+   {k:['whatsapp','phone number','call you','your number','mobile'],
+     r:"For privacy, Shameeha doesn't share her phone number publicly — but email reaches her fast and she reads everything personally: <a href='mailto:fshamlink99@gmail.com'>fshamlink99@gmail.com</a>. You can also connect on <a href='https://www.linkedin.com/in/fathima-shameeha' target='_blank' rel='noopener'>LinkedIn</a>."},];
 
 const FALLBACK = "That one's beyond my little helmet 🪐 Try asking about my <b>projects</b>, <b>skills</b>, <b>research</b>, or <b>CV</b> — or email the real Shameeha at <a href='mailto:fshamlink99@gmail.com'>fshamlink99@gmail.com</a>.";

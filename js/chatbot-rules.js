@@ -45,7 +45,7 @@ const RULES = [
    {k:['team','leader','leadership','manage'],
      r:"I've led three teams so far: SMARTLIB (my first — where I learned the ropes), a 4-member intern team shipping the MyOUSL portal to production, and the 5-member NeuroSight team through to a working AI platform. My style: clear task ownership, honest status updates, and unblocking people fast."},
    {k:['neurosight','tumour','tumor','brain','wavefusion'],
-     r:"NeuroSight is my final-year project — an AI brain-tumour detection & patient management platform. I led the 5-member team, and personally built the multilingual chatbot pipeline (DistilBERT + FAISS), the trilingual patient PWA, and the blockchain record integration. The team's WaveFusionNet model reached 98.69% accuracy. Details are on the Projects page!"},
+     r:"NeuroSight is my final-year project — an AI brain-tumour detection & patient management platform. I led the 5-member team, and personally built the multilingual chatbot pipeline (DistilBERT + FAISS), the trilingual patient PWA, and the complete patient management website in research based a real clinical workflow. The team's WaveFusionNet model reached 98.69% accuracy and they integrated records into block chain. Details are on the Projects page!"},
    {k:['myousl','portal','intern'],
      r:"At the OUSL IT Division I directed a 4-member intern team shipping the MyOUSL Student Portal — ASP.NET Core MVC (.NET 10), Clean Architecture, EF Core, and GitHub Actions CI/CD. I delivered 4 modules end-to-end. It serves thousands of students today."},
    {k:['planner','study','timetable'],

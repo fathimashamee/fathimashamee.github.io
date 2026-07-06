@@ -93,6 +93,6 @@ const RULES = [
    {k:['speak','sinhala','tamil','english','trilingual','which languages do you speak'],
      r:"Shameeha is trilingual: <b>English</b> (professional), <b>Sinhala</b> (native), and <b>Tamil</b> (native) — and she builds software in all three. The NeuroSight patient app serves 210 education sections across the three languages."},
    {k:['whatsapp','phone number','call you','your number','mobile'],
-     r:"For privacy, Shameeha doesn't share her phone number publicly — but email reaches her fast and she reads everything personally: <a href='mailto:fshamlink99@gmail.com'>fshamlink99@gmail.com</a>. You can also connect on <a href='https://www.linkedin.com/in/fathima-shameeha' target='_blank' rel='noopener'>LinkedIn</a>."},];
+     r:"For privacy, Shameeha doesn't share her phone number publicly — but email reaches her fast and she reads everything personally: <a href='mailto:fshamlink99@gmail.com'>fshamlink99@gmail.com</a>. You can also connect on <a href='https://www.linkedin.com/in/fathima-shameeha' target='_blank' rel='noopener'>LinkedIn</a>."}];
 
 const FALLBACK = "That one's beyond my little helmet 🪐 Try asking about my <b>projects</b>, <b>skills</b>, <b>research</b>, or <b>CV</b> — or email the real Shameeha at <a href='mailto:fshamlink99@gmail.com'>fshamlink99@gmail.com</a>.";
